@@ -6,7 +6,7 @@
 3. Odświeżenie listy sesji
 
 # Lista sesji
-Lista sesji pobierana jest z http://www.drupalcampwroclaw.pl/api/sessions (JSON). 
+Lista sesji pobierana jest z http://www.drupalcamp.pl/api/sessions (JSON). 
 Adres można zmienić w słowniku tłumaczeń (parametry: json_server, session_json_path).
 ## Widok pionowy
 ![screenshot_2015-05-23-20-03-08](https://cloud.githubusercontent.com/assets/8748753/7785510/d58cc67a-0192-11e5-85f8-fbdfa92694ed.png)
