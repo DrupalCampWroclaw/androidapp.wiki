@@ -46,5 +46,5 @@ Loga dodawane do katalogu https://github.com/DrupalCampWroclaw/androidapp_2015/t
 
 # Słownik tłumaczeń
 ## Lokalizacje słowników
-* **en** https://github.com/DrupalCampWroclaw/androidapp/blob/master/app/DrupalCamp2015/app/src/main/res/values/strings.xml
-* **pl** https://github.com/DrupalCampWroclaw/androidapp/blob/master/app/DrupalCamp2015/app/src/main/res/values-pl/strings.xml
+* **en** https://github.com/DrupalCampWroclaw/androidapp/blob/master/app/DrupalCamp/app/src/main/res/values/strings.xml
+* **pl** https://github.com/DrupalCampWroclaw/androidapp/blob/master/app/DrupalCamp/app/src/main/res/values-pl/strings.xml
